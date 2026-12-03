@@ -1,0 +1,9 @@
+build/
+mx.scratch
+.cache/
+*.elf
+*.hex
+*.bin
+*.map
+.DS_Store
+!.settings
